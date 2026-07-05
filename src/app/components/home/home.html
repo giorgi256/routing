@@ -1,0 +1,13 @@
+<div class="container">
+    @for (recipe of recipes; track recipe.name) {
+        <div class="card">
+            <img [src]="recipe.image" [alt]="recipe.name">
+            <h2><b>name:</b> {{recipe.name}}</h2>
+            <p><b>category:</b> {{recipe.category}}</p>
+            <p><b>cooking time:</b> {{recipe.cookingTime}}</p>
+            <button (click)="addFunc()">add here</button>
+        </div>
+    }
+    <input type="text" placeholder="enter category" [(ngModel)]="category">
+    <button (click)="enterFunc()">click here</button>
+</div>
